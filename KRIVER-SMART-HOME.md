@@ -1,13 +1,10 @@
-**Funcionamiento de las funciones de Busqueda y comparacion de String.**
-
-Cuenta el numero de aciertos de manera secuencial cuando compara los caracteres que recibe por el usart vs una cadena constante. Si el numero de aciertos es igual a la cadena entonces las cadenas son iguales y almacena en una estructura los siguientes caracteres recibidos hasta que encuentre el caracter del fin de la cadena (":").
-
 # Integracion de Paltaformas con _Kriver SmartHome_
 Para tener una integracion con **Kriver SmartHome** se debe hacer un request de tipo POST desde la aplicacion y en el Body del request debera enviar el comando a ejecutar.
 
-### Comandos enviados en el request
-`INICIO:COMANDO:DATOS:`
-_e.g._ `CMD:CMD_SSID_AND_PASS,DATA:`
+### Comandos aceptados en el request
+Los comandos enviados en el body del request desde la plataforma a integrar deben cumplir con el siguiente formato `INICIO:COMANDO:DATOS:` _e.g._ `CMD:CMD_SSID_AND_PASS,DATA:`.
+
+Los comandos aceptados son los siguientes:
 
 |Comando|Sintax|Parametros|Descripción|
 |--------------|:-----------|:-----------:|-----------|
@@ -21,13 +18,12 @@ _e.g._ `CMD:CMD_SSID_AND_PASS,DATA:`
 
 ### Ejemplos de comando enviado en el Body del request y responses
 
-|Comando|Response|Descripción|
-|--------------|:-----------:|-----------|
-|`CMD:RS,0:`|`{"cmd":"ok"}`|Reinicia el dispositivo.
-|`CMD:OP,10:`|`{"cmd":"ok"}`|Enciende el PORT 0.
-|`CMD:NC,"myRed","12345678": `|`{"cmd":"ok"}`|Intentara conectarse y almacenar en la eeprom al nombre de la red con key pasados como parametro.
-|`CMD:OP,10:`|`{"cmd":"ok"}`|Enciende el PORT 0.
-|`CMD:AP,"myRed","12345678":`|`{"cmd":"ok"}`|Establece en la memoria del ESP8266 el SSID de la red AP con key pasados como parametro.
-|`CMD:NM,3:`|`{"cmd":"ok"}`|Establece el modo de conexion en la red.
-|`CMD:OS,0:`|`{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"M":3}`|Retorna el estado de los puertos de salida y el modo de trabajo en la red.
-|`CMD:NO,0Alcoba Inv:`|`{"cmd":"ok"}`|Asigna el nombre de "Alcoba Inv" al puerto 0, este nombre es reflejado en los menus Encender y Apagar.
+|Comando|Response|Reinicia el Dispositivo|Descripción|
+|--------------|:-----------|:-----------:|-----------|
+|`CMD:RS,0:`|`{"cmd":"ok"}`|SI|Reinicia el dispositivo.
+|`CMD:OP,10:`|`{"cmd":"ok"}`|NO|Enciende el PORT 0.
+|`CMD:NC,"myRed","12345678": `|`{"cmd":"ok"}`|SI|Intentara conectarse y almacenar en la eeprom al nombre de la red con key pasados como parametro.
+|`CMD:AP,"myRed","12345678":`|`{"cmd":"ok"}`|SI|Establece en la memoria del ESP8266 el SSID de la red AP con key pasados como parametro.
+|`CMD:NM,3:`|`{"cmd":"ok"}`|SI|Establece el modo de conexion en la red.
+|`CMD:OS,0:`|`{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"M":3}`|NO|Retorna el estado de los puertos de salida y el modo de trabajo en la red.
+|`CMD:NO,0Alcoba Inv:`|`{"cmd":"ok"}`|NO|Asigna el nombre de "Alcoba Inv" al puerto 0, este nombre es reflejado en los menus Encender y Apagar.
