@@ -7,7 +7,7 @@ Los comandos enviados en el body del request desde la plataforma a integrar debe
 Los comandos aceptados son los siguientes:
 
 |Comando|Sintax|Parametros|Descripción|
-|--------------|:-----------|:-----------:|-----------|
+|-------|:-----|:-----:|--------------------|
 |`CMD:RS,0:`|`CMD:RS,0:`|`"0": No usado` |Reinicia el dispositivo.
 |`CMD:OP,[op][port]:`|`CMD:OP,[1\|0][0-7]:`|`[1:Encender\|0:Apagar][No.Puerto]` |Realiaza Operaciones en el Puerto de Salida.
 |`CMD:NC,"SSID","KEY":`|`CMD:NC,"SSID","KEY":`|`SSID:Nombre de la Red,  KEY:Clave.` |Almacena en la EEPROM desde la posicion 0x01 hasta la posicion 0x27 el SSID y Key de la Red donde se conectara.
