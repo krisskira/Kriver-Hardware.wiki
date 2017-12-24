@@ -1,3 +1,5 @@
+![Company Logo](https://imageshack.com/a/img924/4600/Pec3uO.jpg)
+
 # Diagramas de Funcionamiento del Firmware
 
 
