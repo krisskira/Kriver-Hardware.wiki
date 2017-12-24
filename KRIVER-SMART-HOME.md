@@ -25,5 +25,5 @@ Los comandos aceptados son los siguientes:
 |`CMD:NC,"myRed","12345678": `|`{"cmd":"ok"}`|SI|Intentara conectarse y almacenar en la eeprom al nombre de la red con key pasados como parametro.
 |`CMD:AP,"myRed","12345678":`|`{"cmd":"ok"}`|SI|Establece en la memoria del ESP8266 el SSID de la red AP con key pasados como parametro.
 |`CMD:NM,3:`|`{"cmd":"ok"}`|SI|Establece el modo de conexion en la red.
-|`CMD:OS,0:`|`{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6":0,"7":0,"M":3}`|NO|Retorna el estado de los puertos de salida y el modo de trabajo en la red.
+|`CMD:OS,0:`|`{"0":0,...,"7":0,"M":3}`|NO|Retorna el estado de los puertos de salida y el modo de trabajo en la red.
 |`CMD:NO,0Alcoba Inv:`|`{"cmd":"ok"}`|NO|Asigna el nombre de "Alcoba Inv" al puerto 0, este nombre es reflejado en los menus Encender y Apagar.
