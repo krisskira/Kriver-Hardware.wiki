@@ -1,3 +1,5 @@
+![Company Logo](https://imageshack.com/a/img924/4600/Pec3uO.jpg)
+
 # Integracion de Paltaformas con _Kriver SmartHome_
 Para tener una integracion con **Kriver SmartHome** se debe hacer un request de tipo POST desde la aplicacion y en el Body del request debera enviar el comando a ejecutar.
 
